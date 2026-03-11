@@ -1,0 +1,6 @@
+AWS_ACCESS_KEY = "AKIAVCB27Q2HNTDMVDEW"
+AWS_SECRET_KEY = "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"
+AWS_REGION = "ap-south-1"
+BUCKET_NAME = "anoc-enoc-analyzer"
+UPLOAD_FOLDER = "uploads/"
+EXTRACTED_FOLDER = "extracted/"
