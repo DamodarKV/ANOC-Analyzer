@@ -1,6 +1,8 @@
-AWS_ACCESS_KEY = "AKIAVCB27Q2HNTDMVDEW"
-AWS_SECRET_KEY = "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"
-AWS_REGION = "ap-south-1"
-BUCKET_NAME = "anoc-enoc-analyzer"
+import os
+
+AWS_ACCESS_KEY = os.getenv("AWS_ACCESS_KEY")
+AWS_SECRET_KEY = os.getenv("AWS_SECRET_KEY")
+AWS_REGION = os.getenv("AWS_REGION")
+BUCKET_NAME = os.getenv("BUCKET_NAME")
 UPLOAD_FOLDER = "uploads/"
 EXTRACTED_FOLDER = "extracted/"
